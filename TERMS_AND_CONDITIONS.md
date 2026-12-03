@@ -1,6 +1,6 @@
 # Terms and Conditions for Multi-Minigames: 1v1 Offline Battles
 
-**Last Updated:** December 3, 2026
+**Last Updated:** December 4, 2026
 
 By downloading, installing, or using "Multi-Minigames: 1v1 Offline Battles" ("the App"), these terms automatically apply to you. Please read them carefully before using the App. 
 
@@ -85,7 +85,7 @@ We may update the App periodically to introduce new features, resolve bugs, or m
 ---
 
 ### 9. Governing Law
-These Terms and Conditions, and any dispute arising out of or in connection with them, shall be governed by and construed in accordance with the laws of the developer's country of residence (Turkey), without regard to its conflict of law provisions.
+These Terms are governed by the laws of the Federal Republic of Germany, excluding the UN Convention on Contracts for the International Sale of Goods (CISG). If you use the App as a consumer, this choice of law does not deprive you of the protection of the mandatory consumer laws of the country where you live.
 
 ---
 
