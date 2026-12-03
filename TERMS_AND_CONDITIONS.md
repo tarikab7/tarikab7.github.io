@@ -1,8 +1,22 @@
 # Terms and Conditions for Multi-Minigames: 1v1 Offline Battles
 
-**Last Updated:** November 28, 2026
+**Last Updated:** December 3, 2026
 
 By downloading, installing, or using "Multi-Minigames: 1v1 Offline Battles" ("the App"), these terms automatically apply to you. Please read them carefully before using the App. 
+
+---
+
+### Impressum / Legal Notice
+Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz):
+
+Seyhan Tarik Akgöz  
+Elsavastraße 78  
+63863 Eschau  
+Deutschland / Germany
+
+E-Mail: studio@tarikakgoz.com
+
+Verantwortlich für den Inhalt (§ 18 Abs. 2 MStV): Seyhan Tarik Akgöz, Anschrift wie oben.
 
 ---
 

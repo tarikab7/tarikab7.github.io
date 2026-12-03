@@ -1,12 +1,12 @@
 # Privacy Policy for Multi-Minigames: 1v1 Offline Battles
 
-**Last Updated:** November 28, 2026
+**Last Updated:** December 3, 2026
 
 This Privacy Policy describes how we collect, use, process, and protect your information when you download, install, and use the mobile application "Multi-Minigames: 1v1 Offline Battles" ("the App").
 
 ### 1. Data Controller
 The Data Controller responsible for the processing of your personal information in connection with the App is:
-*   **Developer:** Seyhan Tarik Akgöz
+*   **Developer:** Seyhan Tarik Akgöz, Elsavastraße 78, 63863 Eschau, Germany
 *   **Contact Email:** studio@tarikakgoz.com
 
 ---
@@ -39,7 +39,7 @@ To support the ongoing development, performance optimization, and monetization o
 *   **Unity Ads (via AdMob mediation):** Some ads are delivered by Unity Ads through Google AdMob. Unity and its advertising partners may collect device data and identifiers (such as the Android Advertising ID), IP address and ad-interaction data to show, measure and (where you consent) personalize ads. See [Unity's Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 *   **Google Firebase:** To monitor and improve App stability, performance, and user engagement, we utilize the Google Firebase SDK:
     *   *Firebase Crashlytics:* Automatically collects anonymous crash reports, stack traces, and device telemetry (such as device model, OS version, RAM capacity, and battery level) whenever the App crashes in the wild.
-    *   *Firebase Analytics:* Collects pseudonymous usage statistics (such as screen transitions, active game sessions, feature engagement and ad impressions), linked to a random app-instance identifier rather than your name or contact details.
+    *   *Firebase Analytics:* Collects pseudonymous usage statistics (such as screen transitions, active game sessions, feature engagement and ad impressions), linked to a random app-instance identifier rather than your name or contact details. In the EEA and the UK, Firebase Analytics stays switched off until you consent to storing and accessing information on your device in the consent dialog; you can change this any time via Settings.
     *   *Firebase Remote Config & A/B Testing:* The App downloads ad-pacing settings (such as how often interstitial ads may appear and how long new players see no banner ads) from Google. To deliver these settings, Google uses a random Firebase installation identifier. Different players may receive different settings as part of experiments that measure which settings work best. These settings are limited to safe ranges and never change gameplay.
 *   **Consent Management (UMP SDK):** For users residing in the European Economic Area (EEA), the United Kingdom, and other regulated regions, we implement the Google User Messaging Platform (UMP) SDK. Upon the first launch of the App, you will be presented with a single interactive consent panel allowing you to choose whether to accept personalized advertising. Your choice applies to Google and its ad partners, including Unity Ads, so you are not asked again before each ad.
 
@@ -49,9 +49,9 @@ To learn more about how Google handles and protects your data, please review: [G
 
 ### 3. Legal Bases for Processing (GDPR Compliance)
 If you reside in the European Economic Area (EEA) or the United Kingdom, we process any personal data under the following legal bases of the General Data Protection Regulation (GDPR):
-*   **Consent (Art. 6(1)(a) GDPR):** For the serving of personalized advertisements through Google AdMob and its mediation partner Unity Ads, where you have explicitly opted in via our consent dialog. You have the right to withdraw this consent at any time.
+*   **Consent (Art. 6(1)(a) GDPR):** For the serving of personalized advertisements through Google AdMob and its mediation partner Unity Ads, and for Firebase Analytics usage statistics, where you have explicitly opted in via our consent dialog (Art. 6(1)(a) GDPR together with § 25(1) TDDDG). You have the right to withdraw this consent at any time via Settings.
 *   **Performance of a Contract (Art. 6(1)(b) GDPR):** For establishing and maintaining local P2P matches (e.g., audio and device connection transmissions) that you request when initiating a local game.
-*   **Legitimate Interests (Art. 6(1)(f) GDPR):** For rendering basic, non-personalized ads, analyzing pseudonymous usage diagnostics, testing ad-pacing settings, tuning ad frequency on your device, preventing fraudulent billing practices, and for the friends leaderboard, which you can turn off at any time in Settings. You may object to this processing at any time by contacting us.
+*   **Legitimate Interests (Art. 6(1)(f) GDPR):** For rendering basic, non-personalized ads, analyzing anonymous crash reports, testing ad-pacing settings, tuning ad frequency on your device, preventing fraudulent billing practices, and for the friends leaderboard, which you can turn off at any time in Settings. You may object to this processing at any time by contacting us.
 
 ---
 
@@ -81,11 +81,21 @@ The App is not directed at children under the age of 13 (or the legal age of con
 
 ---
 
-### 7. Changes to This Privacy Policy
+### 7. International Data Transfers
+Google, Unity and their partners may process data in the United States and other countries outside the EEA. Such transfers rely on the EU-U.S. Data Privacy Framework (where the recipient is certified) or on the European Commission's Standard Contractual Clauses.
+
+---
+
+### 8. This Website
+This website is hosted on GitHub Pages (GitHub, Inc., USA). When you open it, GitHub processes your IP address and technical request data in server logs to deliver and secure the site (Art. 6(1)(f) GDPR). Fonts and scripts are served from this website itself; no requests are made to Google Fonts or other content delivery networks, and no cookies or tracking are used. See [GitHub's Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+
+---
+
+### 9. Changes to This Privacy Policy
 We may update this Privacy Policy from time to time to reflect operational or regulatory changes. We will notify you of any modifications by updating the "Last Updated" date at the top of this policy. You are encouraged to review this page periodically.
 
 ---
 
-### 8. Contact Us
+### 10. Contact Us
 If you have any questions, concerns, or requests regarding your privacy, please reach out to us at:
 *   **Email:** studio@tarikakgoz.com
