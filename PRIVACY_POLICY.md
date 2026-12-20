@@ -1,6 +1,6 @@
 # Privacy Policy for Multi-Minigames: 1v1 Offline Battles
 
-**Last Updated:** December 3, 2026
+**Last Updated:** December 20, 2026
 
 This Privacy Policy describes how we collect, use, process, and protect your information when you download, install, and use the mobile application "Multi-Minigames: 1v1 Offline Battles" ("the App").
 
@@ -35,13 +35,15 @@ The App shows how you rank among the players your phone knows about. It works wi
 
 #### C. Data Processed by Third-Party Services (Advertising, Analytics & Crash Reporting)
 To support the ongoing development, performance optimization, and monetization of the App, we integrate secure third-party services provided by Google and Unity:
+*   **Ad Formats & Requests:** The App may show banners and full-screen ads between games, including before a rematch against a bot. You choose whether to watch a rewarded ad. If an ad fails to load, the App may send another request automatically, even before you choose to watch.
 *   **Google AdMob:** AdMob may collect and process device-level identifiers (such as the Android Advertising ID), cookies, IP addresses, and interaction history with ads for analytics and targeting.
-*   **Unity Ads (via AdMob mediation):** Some ads are delivered by Unity Ads through Google AdMob. Unity and its advertising partners may collect device data and identifiers (such as the Android Advertising ID), IP address and ad-interaction data to show, measure and (where you consent) personalize ads. See [Unity's Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
+*   **Unity Ads (via AdMob mediation):** Google AdMob may request ads from Unity Ads. When ads are initialized, the App sends Unity a consent signal based on whether you allowed information to be stored on or accessed from your device. Unity and its advertising partners may collect device data and identifiers (such as the Android Advertising ID), IP address and ad-interaction data to show, measure and (where you consent) personalize ads. See [Unity's Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 *   **Google Firebase:** To monitor and improve App stability, performance, and user engagement, we utilize the Google Firebase SDK:
     *   *Firebase Crashlytics:* Automatically collects anonymous crash reports, stack traces, and device telemetry (such as device model, OS version, RAM capacity, and battery level) whenever the App crashes in the wild.
-    *   *Firebase Analytics:* Collects pseudonymous usage statistics (such as screen transitions, active game sessions, feature engagement and ad impressions), linked to a random app-instance identifier rather than your name or contact details. In the EEA and the UK, Firebase Analytics stays switched off until you consent to storing and accessing information on your device in the consent dialog; you can change this any time via Settings.
+    *   *Firebase Analytics:* Collects pseudonymous usage statistics (such as screen transitions, active game sessions, feature engagement and ad impressions), linked to a random app-instance identifier rather than your name or contact details. In the EEA and the UK, Firebase Analytics stays switched off until you consent to storing and accessing information on your device in the consent dialog.
     *   *Firebase Remote Config & A/B Testing:* The App downloads ad-pacing settings (such as how often interstitial ads may appear and how long new players see no banner ads) from Google. To deliver these settings, Google uses a random Firebase installation identifier. Different players may receive different settings as part of experiments that measure which settings work best. These settings are limited to safe ranges and never change gameplay.
-*   **Consent Management (UMP SDK):** For users residing in the European Economic Area (EEA), the United Kingdom, and other regulated regions, we implement the Google User Messaging Platform (UMP) SDK. Upon the first launch of the App, you will be presented with a single interactive consent panel allowing you to choose whether to accept personalized advertising. Your choice applies to Google and its ad partners, including Unity Ads, so you are not asked again before each ad.
+*   **Consent Management (UMP SDK):** Where required, including in the European Economic Area (EEA), the United Kingdom and Switzerland, Google’s User Messaging Platform (UMP) shows a form explaining how advertising partners use your data. You can review the partners and purposes in the form. AdMob can update the list automatically when the ad networks we use change. Adding a partner to the list does not give that partner your consent.
+*   **Your choices:** Where available, open Settings > Privacy Options to review or change your choices or withdraw consent. If you cannot find this option, contact studio@tarikakgoz.com for help.
 
 To learn more about how Google handles and protects your data, please review: [Google's Privacy & Terms](https://policies.google.com/technologies/partner-sites). For Unity, see [Unity's Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 
@@ -49,7 +51,7 @@ To learn more about how Google handles and protects your data, please review: [G
 
 ### 3. Legal Bases for Processing (GDPR Compliance)
 If you reside in the European Economic Area (EEA) or the United Kingdom, we process any personal data under the following legal bases of the General Data Protection Regulation (GDPR):
-*   **Consent (Art. 6(1)(a) GDPR):** For the serving of personalized advertisements through Google AdMob and its mediation partner Unity Ads, and for Firebase Analytics usage statistics, where you have explicitly opted in via our consent dialog (Art. 6(1)(a) GDPR together with § 25(1) TDDDG). You have the right to withdraw this consent at any time via Settings.
+*   **Consent (Art. 6(1)(a) GDPR):** For the serving of personalized advertisements through Google AdMob and its mediation partner Unity Ads, and for Firebase Analytics usage statistics, where you have explicitly opted in via our consent dialog (Art. 6(1)(a) GDPR together with § 25(1) TDDDG). You can withdraw consent at any time (see section 2C).
 *   **Performance of a Contract (Art. 6(1)(b) GDPR):** For establishing and maintaining local P2P matches (e.g., audio and device connection transmissions) that you request when initiating a local game.
 *   **Legitimate Interests (Art. 6(1)(f) GDPR):** For rendering basic, non-personalized ads, analyzing anonymous crash reports, testing ad-pacing settings, tuning ad frequency on your device, preventing fraudulent billing practices, and for the friends leaderboard, which you can turn off at any time in Settings. You may object to this processing at any time by contacting us.
 
@@ -60,7 +62,7 @@ If you are a California resident, the California Consumer Privacy Act (CCPA), as
 *   **Categories of Information Collected:** In the preceding 12 months, third-party services integrated within the App (Google AdMob, Unity Ads and Google Firebase) may have collected identifiers (e.g., IP address, device ad ID, app-instance and Firebase installation IDs) and internet/electronic network activity.
 *   **Leaderboard:** your player name, profile picture, player ID and game statistics are shared with other players' devices to provide the friends leaderboard (see section 2B). We do not receive or sell this data.
 *   **Sale or Sharing of Personal Information:** We do not directly sell your personal data. However, sharing device identifiers with advertising networks for personalized advertising may be classified as a "sale" or "sharing" under California law. 
-*   **Opt-Out Right:** You can opt-out of personalized tracking at any time by accessing the in-app privacy settings form, or by utilizing device-level privacy settings (such as enabling "Opt out of Ads Personalization" or "Delete Advertising ID" on your Android device).
+*   **Opt-Out Right:** You can request to opt out of the sale or sharing of your personal information by emailing studio@tarikakgoz.com. You can also review your ad choices in Settings > Privacy Options where available. Android’s privacy settings let you limit ad personalization or delete your advertising ID on supported devices.
 
 ---
 
@@ -69,7 +71,7 @@ Depending on your geographical location (e.g., GDPR/CCPA jurisdictions), you hol
 *   **Right of Access & Portability:** Request details about the data we or our partners collect.
 *   **Right to Rectification:** Request corrections to inaccurate information.
 *   **Right to Erasure ("Right to be Forgotten"):** Request deletion of data. (Note: Because we do not store your personal data on any servers, we hold no active user accounts or data files to delete. Data kept on your device, including the ad-revenue average, is removed when you clear the App's data or uninstall it. Leaderboard cards live on other players' phones, which we cannot access; use the "Share on friends leaderboard" switch to publish a removal notice).
-*   **Right to Withdraw Consent:** Revoke your ad-tracking consent at any time via the UMP consent form in the App settings.
+*   **Right to Withdraw Consent:** You can withdraw consent at any time. See section 2C for instructions.
 *   **Right to Lodge a Complaint:** You have the right to contact or lodge a complaint with your local Data Protection Authority.
 
 ---
