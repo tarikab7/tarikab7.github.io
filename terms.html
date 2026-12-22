@@ -52,6 +52,15 @@
           return '<div class="toy-section-card">' + trimmed + '</div>';
         }).join('');
 
+        // terms.html#impressum shows only that section, so the legal text keeps one source.
+        if (location.hash === '#impressum') {
+          const impressum = parts.find(part => /^<h3>Impressum/i.test(part.trim()));
+          if (impressum) {
+            formatted = '<div class="toy-section-card">' + impressum.trim() + '</div>';
+            document.title = 'Impressum - Multi-Minigames';
+          }
+        }
+
         container.innerHTML = typeof DOMPurify !== 'undefined' ? DOMPurify.sanitize(formatted) : formatted;
       })
       .catch(err => {
