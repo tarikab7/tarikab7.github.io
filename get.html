@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Multi-Minigames on Google Play</title>
+  <link rel="icon" type="image/png" href="favicon.png?v=2">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="centered">
+
+  <div class="main-card">
+    <img src="favicon.png" alt="Multi-Minigames Icon" class="app-icon-img">
+    <h1>Multi-Minigames</h1>
+    <p class="developer">Play solo or 1v1 on two phones</p>
+    <p class="info-text">Free on Google Play &bull; Android only</p>
+
+    <div class="links-grid">
+      <a id="store" href="https://play.google.com/store/apps/details?id=com.tarik.multiminigames" class="link-btn btn-play">
+        Get it on Google Play
+      </a>
+    </div>
+
+    <p class="info-text">Button not working? Tap ⋯ and choose “Open in browser”, or use the <a href="https://play.google.com/store/apps/details?id=com.tarik.multiminigames">web link</a>.</p>
+
+    <footer>
+      <p><a href="privacy-policy.html">Privacy Policy</a> &bull; <a href="terms.html">Impressum</a></p>
+    </footer>
+  </div>
+
+  <script>
+    // In-app browsers (Instagram) show the Play web page; on Android ask for the Play Store app instead.
+    if (/Android/i.test(navigator.userAgent)) {
+      var web = document.getElementById('store').href;
+      document.getElementById('store').href =
+        'intent://details?id=com.tarik.multiminigames#Intent;scheme=market;package=com.android.vending;' +
+        'S.browser_fallback_url=' + encodeURIComponent(web) + ';end';
+    }
+  </script>
+
+</body>
+</html>
